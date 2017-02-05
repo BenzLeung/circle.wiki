@@ -13,6 +13,6 @@ This is a small small small game that invented by myself. I made it for learning
 
 There are many circles in this game. Using arrow keys in keyboard to control the main circle, let it collect the red circles and don't touch the other circles.
 
-**[[PLAY NOW! >>]](https://benzleung.github.io/circle/)**
+**[PLAY NOW! >>](https://benzleung.github.io/circle/)**
 
 (Forgive my poor English.)
