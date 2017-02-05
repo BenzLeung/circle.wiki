@@ -6,7 +6,7 @@
 ## 2017-02-03
 
 + 整理代码，加入 requireJs
-+ refactor the cod, add requireJs
++ refactor the code, add requireJs
 
 ## 2017-01-29
 
