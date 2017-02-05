@@ -1,7 +1,7 @@
 ## 2017-02-05
 
-+ 撰写更新日志
-+ Write this Change Log
++ 加入多语言功能，支持英文和简体中文，但是目前只能根据系统语言自动选择语言，暂时不能手动选择
++ Add multi-language function, support English and Simplified Chinese. But you cannot choose language in game yet, the game will read the "navigator.language" value to change language automatically.
 
 ## 2017-02-04
 
