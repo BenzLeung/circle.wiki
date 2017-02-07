@@ -1,14 +1,12 @@
 ## 2017-02-07
 
 + 学习 cocos 的 Menu 控件的用法，做了一个简单的标题页
-+ 现在可以在标题页选择语言了
-+ 加入“关于”页
-+ 待开发：游戏结束后退出到标题页
-
-
 + Learn how to use the "Menu" class in cocos, and then make a simple title scene.
++ 现在可以在标题页选择语言了
 + You can choose language on the title scene now.
++ 加入“关于”页
 + Add an "About" scene.
++ 待开发：游戏结束后退出到标题页
 + TODO: Go back to title scene when game over.
 
 ## 2017-02-05
