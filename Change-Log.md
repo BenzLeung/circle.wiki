@@ -5,6 +5,7 @@
 + 加入“关于”页
 + 待开发：游戏结束后退出到标题页
 
+
 + Learn how to use the "Menu" class in cocos, and then make a simple title scene.
 + You can choose language on the title scene now.
 + Add an "About" scene.
