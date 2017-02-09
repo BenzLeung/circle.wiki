@@ -1,3 +1,10 @@
+## 2017-02-09
+
++ 适配了移动端和触摸屏。
++ Compatible to mobile platform and touch screen.
++ 为微信分享配置了文字和图片。
++ Deploy a string and a picture for Wechat sharing.
+
 ## 2017-02-08
 
 + 为标题页做了一点动画效果。
