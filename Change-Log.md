@@ -1,3 +1,8 @@
+## 2017-02-10
+
++ 加入百度统计（只想看看有多少人玩）。
++ Add "Baidu-Tongji" Analysic module (Just to see how many people played).
+
 ## 2017-02-09
 
 + 适配了移动端和触摸屏。
