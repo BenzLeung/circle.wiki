@@ -1,3 +1,10 @@
+## 2017-02-13
+
++ 移动模式中添加提示，提示手指不需要挡住主角，可以在屏幕任意位置控制主角。
++ Add a tip for mobile mode, remind player that the finger don't need to cover the main circle.
++ 移动模式中添加提示，在手指移出底部时提醒玩家。
++ Add a tip for mobile mode, remind player when the finger is out of screen.
+
 ## 2017-02-10
 
 + 加入百度统计（只想看看有多少人玩）。
